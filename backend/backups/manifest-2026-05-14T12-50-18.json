@@ -1,0 +1,54 @@
+{
+  "app": {
+    "name": "Facturation Pro",
+    "version": "1.0.0"
+  },
+  "database": {
+    "version": "1",
+    "engine": "SQLite",
+    "original_path": "C:\\Users\\HP\\Desktop\\Facturation-app\\backend\\database\\facturation.sqlite",
+    "backup_file": "database-2026-05-14T12-50-18.sqlite"
+  },
+  "backup": {
+    "created_at": "2026-05-14T12:50:18.102Z",
+    "file_name": "backup-facturation-2026-05-14T12-50-18.zip",
+    "type": "full",
+    "includes_schema": true,
+    "includes_data": true,
+    "includes_all_tables": true
+  },
+  "tables": [
+    {
+      "table": "admins",
+      "rows": 1
+    },
+    {
+      "table": "app_metadata",
+      "rows": 2
+    },
+    {
+      "table": "clients",
+      "rows": 5
+    },
+    {
+      "table": "company_settings",
+      "rows": 1
+    },
+    {
+      "table": "invoice_items",
+      "rows": 10
+    },
+    {
+      "table": "invoices",
+      "rows": 6
+    },
+    {
+      "table": "payments",
+      "rows": 5
+    },
+    {
+      "table": "products",
+      "rows": 5
+    }
+  ]
+}

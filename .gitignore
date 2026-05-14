@@ -1,0 +1,28 @@
+# dépendances
+node_modules/
+
+
+
+# build Next.js / React / Node
+.next/
+dist/
+build/
+out/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# uploads / fichiers générés
+uploads/
+public/uploads/
+
+# base de données locale
+*.sqlite
+*.db
+
+# système
+.DS_Store
+Thumbs.db
